@@ -24,6 +24,41 @@ This repository contains certificates and training achievements that represent m
 
 
 ---
+---
+
+## 📊 AnalystLab Africa Internship Programme
+
+**Organization:** AnalystLab Africa
+**Programme:** AnalystLab Africa Internship Programme
+**Achievement:** Certificate of Completion
+**Completion Date:** September 2026
+
+### Skills Developed
+
+* Data Analysis
+* Python for Data Analysis
+* SQL
+* Microsoft Power BI
+* Data Visualization
+* Data Cleaning
+* Exploratory Data Analysis (EDA)
+* ETL and Data Transformation
+
+### Practical Projects
+
+During the internship, I applied these skills through practical, real-world data projects, including:
+
+* 📊 **Telco Customer Churn Analysis**
+* 📈 **Apple Stock Market Analysis**
+* 🌦️ **Weather ETL Pipeline**
+* 🌍 **World Development Indicators (WDI) Africa Capstone Project**
+
+The programme strengthened my ability to work with real datasets, perform analysis, build data pipelines, create visualizations, and communicate data-driven insights.
+
+### Certificate
+
+📜 **AnalystLab Africa Internship Programme — Certificate of Completion**
+
 
 ## 🚀 About Me
 
